@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://msr-br.github.io/as-viagens-de-ibn-hakim/sitemap.xml
