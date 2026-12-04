@@ -50,6 +50,15 @@
     document.head.append(script);
     showChapter();
   }
+  const resumo = document.querySelector('#ouvir audio');
+  if (resumo) {
+    function contarOuvinte() {
+      if (!permitted) return;
+      tag('event', 'inicio_resumo_audio');
+      resumo.removeEventListener('playing', contarOuvinte);
+    }
+    resumo.addEventListener('playing', contarOuvinte);
+  }
   const choice = read('localStorage', choiceKey);
   panel.hidden = false;
   panel.open = choice === null;
